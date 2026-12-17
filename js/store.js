@@ -1,7 +1,12 @@
 // Central data store, auth/admin overrides, and Team Builder URL serialization
 
 const TIER_RANK = { 'T0': 0, 'T0.5': 1, 'T1': 2, 'T2': 3 };
-export const ADMIN_EMAIL = 'andyks.desgin@gmail.com';
+export const ADMIN_EMAIL = 'andyks.design@gmail.com';
+const ADMIN_EMAILS = new Set(['andyks.design@gmail.com', 'andyks.desgin@gmail.com']);
+
+export function isAdminEmail(email) {
+  return Boolean(email && ADMIN_EMAILS.has(email.trim().toLowerCase()));
+}
 const STORAGE_USER_KEY = 'sgz_wt_user_v1';
 const STORAGE_OVERRIDE_KEY = 'sgz_wt_admin_overrides_v1';
 
@@ -47,7 +52,7 @@ export function loadSavedAuth() {
     const u = JSON.parse(raw);
     if (u?.email) {
       store.user.email = u.email;
-      store.user.isAdmin = u.email.trim().toLowerCase() === ADMIN_EMAIL;
+      store.user.isAdmin = isAdminEmail(u.email);
     }
   } catch { /* ignore */ }
 }
@@ -55,7 +60,7 @@ export function loadSavedAuth() {
 export function signIn(email) {
   const clean = email.trim().toLowerCase();
   store.user.email = clean;
-  store.user.isAdmin = clean === ADMIN_EMAIL;
+  store.user.isAdmin = isAdminEmail(clean);
   localStorage.setItem(STORAGE_USER_KEY, JSON.stringify(store.user));
   return store.user.isAdmin;
 }

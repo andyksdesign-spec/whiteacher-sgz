@@ -1,6 +1,6 @@
 import {
   store,
-  ADMIN_EMAIL,
+  isAdminEmail,
   loadAllData,
   tierValue,
   signIn,
@@ -995,7 +995,14 @@ function bindEvents() {
     }
   });
 
-  document.addEventListener('submit', e => {
+const ADMIN_PASS_HASH = '7406e68a2dbe0ba19c1c70e1fe355787850e33432abecc18761ca16b81c609c5';
+
+async function sha256Hex(str) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+  document.addEventListener('submit', async e => {
     if (e.target.id === 'heroSearchForm') {
       e.preventDefault();
       const q = document.getElementById('heroSearchInput').value;
@@ -1042,9 +1049,12 @@ function bindEvents() {
       e.preventDefault();
       const email = document.getElementById('loginEmailInput').value.trim().toLowerCase();
       const pass = document.getElementById('loginPassInput').value;
-      if (email === ADMIN_EMAIL && pass !== 'whiteacher') {
-        showToast('管理員驗證碼錯誤（預設：whiteacher）');
-        return;
+      if (isAdminEmail(email)) {
+        const hash = await sha256Hex(pass);
+        if (hash !== ADMIN_PASS_HASH) {
+          showToast('管理員密碼錯誤，請再試一次');
+          return;
+        }
       }
       const isAdm = signIn(email);
       syncAuthUI();

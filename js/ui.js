@@ -1,4 +1,4 @@
-import { store, factionDisplay, ADMIN_EMAIL } from './store.js';
+import { store, factionDisplay } from './store.js';
 
 export function esc(str) {
   if (str === null || str === undefined) return '';
@@ -667,16 +667,16 @@ export function renderLoginModal() {
     <div style="max-width:460px;margin:0 auto;padding:6px 0;">
       <h3 style="margin:0 0 6px;font-family:var(--font-serif);">會員／管理員登入</h3>
       <p style="margin:0 0 14px;font-size:0.84rem;color:var(--text-muted);">
-        使用管理員帳號 <code style="color:var(--gold);">${esc(ADMIN_EMAIL)}</code> 登入後，可啟用「強度榜拖曳排序」與「武將頭像微調」工具。
+        輸入您的 Email 即可登入；若為網站管理員帳號，請一併輸入管理員密碼以啟用編輯工具。
       </p>
       <form id="loginForm" style="display:flex;flex-direction:column;gap:12px;">
         <div>
           <label style="display:block;font-size:0.82rem;color:var(--text-muted);margin-bottom:4px;">電子郵件 Email</label>
-          <input type="email" id="loginEmailInput" class="input-search" style="width:100%;" placeholder="請輸入 Email（管理員：${esc(ADMIN_EMAIL)}）" required />
+          <input type="email" id="loginEmailInput" class="input-search" style="width:100%;" placeholder="請輸入您的 Email" required />
         </div>
         <div id="loginPasscodeWrap">
-          <label style="display:block;font-size:0.82rem;color:var(--text-muted);margin-bottom:4px;">管理員驗證碼（一般訪客可留空；管理員預設：<code style="color:var(--gold);">whiteacher</code>）</label>
-          <input type="password" id="loginPassInput" class="input-search" style="width:100%;" placeholder="管理員驗證碼" />
+          <label style="display:block;font-size:0.82rem;color:var(--text-muted);margin-bottom:4px;">管理員密碼（一般訪客可留空）</label>
+          <input type="password" id="loginPassInput" class="input-search" style="width:100%;" placeholder="請輸入管理員密碼" />
         </div>
         <button type="submit" class="btn btn-gold">登入</button>
       </form>
