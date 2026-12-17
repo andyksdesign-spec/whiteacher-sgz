@@ -1,0 +1,461 @@
+{
+  "teams": [
+    {
+      "id": "wu-fire-longxiang",
+      "name": "周瑜吳國火燒龍驤隊（小白老師實戰隊）",
+      "archetype": "龍驤陣・灼燒雙核",
+      "factionFocus": "吳",
+      "formationId": "long-xiang",
+      "difficulty": "吳國主流",
+      "pveRating": "T0.5",
+      "pvpRating": "T0",
+      "summary": "小白老師目前主力吳國 45 級國家隊配置！踩滿「龍驤陣」全吳國條件，周瑜吃 1 號位持續傷害 +12%、陸遜吃智力 +7%、孫權吃全屬性 +4%、孫堅吃前 3 回合免傷 +17%、大喬吃治療 +9%。",
+      "tactics": "孫堅站 4 號位開嘲諷穩吃前 3 回合火力；周瑜與陸遜聯手鋪滿灼燒與連鎖火海，孫權傳遞全體增益，大喬保證低損續航。",
+      "videoIds": [
+        "BEG14WYrzA8",
+        "aDH2Z4LbmXA",
+        "8hlqyTy8eHc"
+      ],
+      "slots": [
+        {
+          "generalId": "zhou-yu",
+          "formationSlot": 1,
+          "skillIds": [
+            "chen-sha-jue-shui",
+            "xing-ji-jun-lue"
+          ]
+        },
+        {
+          "generalId": "lu-xun",
+          "formationSlot": 2,
+          "skillIds": [
+            "chen-sha-jue-shui",
+            "xing-ji-jun-lue"
+          ]
+        },
+        {
+          "generalId": "sun-quan",
+          "formationSlot": 3,
+          "skillIds": [
+            "combat-016",
+            "zhi-ji"
+          ]
+        },
+        {
+          "generalId": "sun-jian",
+          "formationSlot": 4,
+          "skillIds": [
+            "gu-ruo-jin-tang",
+            "yi-fu-dang-guan"
+          ]
+        },
+        {
+          "generalId": "da-qiao",
+          "formationSlot": 5,
+          "skillIds": [
+            "combat-016",
+            "zhi-ji"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shu-guanyu-fengshi",
+      "name": "關羽蜀漢鋒矢突擊隊（小白老師實戰隊）",
+      "archetype": "鋒矢陣・免費聯動混編",
+      "factionFocus": "蜀",
+      "formationId": "feng-shi",
+      "difficulty": "親民高CP",
+      "pveRating": "T0.5",
+      "pvpRating": "T0.5",
+      "summary": "小白老師實戰 42 級蜀國二隊！用關羽＋趙雲雙物理推進，搭配簽到送的拉姆薩（異・蜀）前排扛傷、黃月英砲台支援與甘氏持續群補，湊滿 5 人蜀國陣營加成。",
+      "tactics": "關羽／趙雲搶佔鋒矢陣 1、2 號位壓制反擊與提高傷害；拉姆薩帶【虎徹】降敵智力兼顧坦度，甘氏站 5 號位享治療 +7.5%。",
+      "videoIds": [
+        "aDH2Z4LbmXA",
+        "8hlqyTy8eHc"
+      ],
+      "slots": [
+        {
+          "generalId": "guan-yu",
+          "formationSlot": 1,
+          "skillIds": [
+            "yi-shen-shi-dan",
+            "chen-xu-er-ru"
+          ]
+        },
+        {
+          "generalId": "zhao-yun",
+          "formationSlot": 2,
+          "skillIds": [
+            "yi-shen-shi-dan",
+            "gong-qi-bu-bei"
+          ]
+        },
+        {
+          "generalId": "ramza",
+          "formationSlot": 3,
+          "skillIds": [
+            "hu-che",
+            "gu-ruo-jin-tang"
+          ]
+        },
+        {
+          "generalId": "huang-yueying",
+          "formationSlot": 4,
+          "skillIds": [
+            "chen-xu-er-ru",
+            "zhi-ji"
+          ]
+        },
+        {
+          "generalId": "gan-shi",
+          "formationSlot": 5,
+          "skillIds": [
+            "combat-016",
+            "zhi-ji"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wei-xiahou-fangyuan",
+      "name": "夏侯淵魏國方圓騎盾隊（小白老師實戰隊）",
+      "archetype": "方圓陣・魏國聯動國家隊",
+      "factionFocus": "魏",
+      "formationId": "fang-yuan",
+      "difficulty": "中高配",
+      "pveRating": "T0.5",
+      "pvpRating": "T0.5",
+      "summary": "小白老師實戰 38 級魏國隊！夏侯淵＋迪利塔（異・魏）＋曹操＋甄氏＋夏侯惇啟動「方圓陣」，兼具物理點殺、謀略標記吸血、甄氏傳遞治療與夏侯惇反擊坦度。",
+      "tactics": "夏侯惇吃 5 號位兵刃免傷 +16% 站最前排；甄氏站 4 號位強化治療，曹操站 3 號位打標記吸血，夏侯淵與迪利塔集火點殺脆皮。",
+      "videoIds": [
+        "aDH2Z4LbmXA"
+      ],
+      "slots": [
+        {
+          "generalId": "xiahou-yuan",
+          "formationSlot": 1,
+          "skillIds": [
+            "gong-qi-bu-bei",
+            "yi-shen-shi-dan"
+          ]
+        },
+        {
+          "generalId": "delita",
+          "formationSlot": 2,
+          "skillIds": [
+            "chen-xu-er-ru",
+            "gong-qi-bu-bei"
+          ]
+        },
+        {
+          "generalId": "cao-cao",
+          "formationSlot": 3,
+          "skillIds": [
+            "meng-de-bing-fa",
+            "combat-016"
+          ]
+        },
+        {
+          "generalId": "zhen-shi",
+          "formationSlot": 4,
+          "skillIds": [
+            "combat-016",
+            "zhi-ji"
+          ]
+        },
+        {
+          "generalId": "xiahou-dun",
+          "formationSlot": 5,
+          "skillIds": [
+            "gu-ruo-jin-tang",
+            "yi-fu-dang-guan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fft-wu-thunder",
+      "name": "FFT 聯動雷神吳國龍驤隊",
+      "archetype": "龍驤陣・奧蘭多＋周瑜雙核",
+      "factionFocus": "吳",
+      "formationId": "long-xiang",
+      "difficulty": "聯動頂配",
+      "pveRating": "T0",
+      "pvpRating": "T0",
+      "summary": "讓《FFT》聯動天花板「奧蘭多（異・吳）」加入吳國一樣可啟動「龍驤陣」！奧蘭多九宮格劍技連發搭配周瑜謀略灼燒，物理法術雙核讓對手難以防禦。",
+      "tactics": "周瑜站 1 號位拉滿持續灼燒；程普站 4 號位開固若金湯與興王定霸保排，奧蘭多帶【全劍技】與【一身是膽】九宮格吸血爆破收割。",
+      "videoIds": [
+        "aDH2Z4LbmXA"
+      ],
+      "slots": [
+        {
+          "generalId": "zhou-yu",
+          "formationSlot": 1,
+          "skillIds": [
+            "chen-sha-jue-shui",
+            "xing-ji-jun-lue"
+          ]
+        },
+        {
+          "generalId": "sun-quan",
+          "formationSlot": 2,
+          "skillIds": [
+            "meng-de-bing-fa",
+            "zhi-ji"
+          ]
+        },
+        {
+          "generalId": "orlandeau",
+          "formationSlot": 3,
+          "skillIds": [
+            "quan-jian-ji",
+            "yi-shen-shi-dan"
+          ]
+        },
+        {
+          "generalId": "cheng-pu",
+          "formationSlot": 4,
+          "skillIds": [
+            "gu-ruo-jin-tang",
+            "yi-fu-dang-guan"
+          ]
+        },
+        {
+          "generalId": "bu-lian-shi",
+          "formationSlot": 5,
+          "skillIds": [
+            "combat-016",
+            "zhi-ji"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shu-heyi-meta",
+      "name": "蜀漢鶴翼桃園五虎頂配隊",
+      "archetype": "鶴翼陣・遊戲官方推薦",
+      "factionFocus": "蜀",
+      "formationId": "he-yi",
+      "difficulty": "高配頂陣",
+      "pveRating": "T0",
+      "pvpRating": "T0",
+      "summary": "《三國志・戰棋版》鶴翼陣官方推薦頂配！趙雲、諸葛亮、張飛、關羽、劉備五人滿編蜀國國家隊，兼顧倒戈續航、移動力+1先手、控制與桃園分傷。",
+      "tactics": "關羽吃 4 號位前 3 回合移動力 +1 搶先手開水淹七軍；諸葛亮站 2 號位吃 9% 智力打神機妙算，劉備站 5 號位享 +11% 治療保護全隊。",
+      "videoIds": [
+        "aDH2Z4LbmXA",
+        "8hlqyTy8eHc"
+      ],
+      "slots": [
+        {
+          "generalId": "zhao-yun",
+          "formationSlot": 1,
+          "skillIds": [
+            "gong-qi-bu-bei",
+            "yi-shen-shi-dan"
+          ]
+        },
+        {
+          "generalId": "zhuge-liang",
+          "formationSlot": 2,
+          "skillIds": [
+            "chen-sha-jue-shui",
+            "xing-ji-jun-lue"
+          ]
+        },
+        {
+          "generalId": "zhang-fei",
+          "formationSlot": 3,
+          "skillIds": [
+            "yi-fu-dang-guan",
+            "gu-ruo-jin-tang"
+          ]
+        },
+        {
+          "generalId": "guan-yu",
+          "formationSlot": 4,
+          "skillIds": [
+            "yi-shen-shi-dan",
+            "chen-xu-er-ru"
+          ]
+        },
+        {
+          "generalId": "liu-bei",
+          "formationSlot": 5,
+          "skillIds": [
+            "combat-016",
+            "meng-de-bing-fa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qun-yulin-burst",
+      "name": "群雄魚鱗呂布控制爆發隊",
+      "archetype": "魚鱗陣・前3回合極限壓制",
+      "factionFocus": "群",
+      "formationId": "yu-lin",
+      "difficulty": "高配",
+      "pveRating": "T0.5",
+      "pvpRating": "T0",
+      "summary": "啟動群雄專屬「魚鱗陣」！呂布＋華雄＋陳宮（或歐蘭）吃滿前 3 回合 14～15% 雙傷加成，高順扛前排反擊，貂蟬／阿格莉亞絲混亂控場打崩對手陣線。",
+      "tactics": "高順站 4 號位開固若金湯吸火；貂蟬控制敵方主核，陳宮／袁紹壓低群體血線後由呂布發動天下無雙連斬收割。",
+      "videoIds": [],
+      "slots": [
+        {
+          "generalId": "lu-bu",
+          "formationSlot": 1,
+          "skillIds": [
+            "yi-shen-shi-dan",
+            "chen-xu-er-ru"
+          ]
+        },
+        {
+          "generalId": "hua-xiong",
+          "formationSlot": 2,
+          "skillIds": [
+            "chen-xu-er-ru",
+            "gong-qi-bu-bei"
+          ]
+        },
+        {
+          "generalId": "yuan-shao",
+          "formationSlot": 3,
+          "skillIds": [
+            "chen-sha-jue-shui",
+            "xing-ji-jun-lue"
+          ]
+        },
+        {
+          "generalId": "gao-shun",
+          "formationSlot": 4,
+          "skillIds": [
+            "gu-ruo-jin-tang",
+            "yi-fu-dang-guan"
+          ]
+        },
+        {
+          "generalId": "diao-chan",
+          "formationSlot": 5,
+          "skillIds": [
+            "zhi-ji",
+            "combat-016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wei-yingyang-hybrid",
+      "name": "魏智混編鷹揚爆發隊",
+      "archetype": "鷹揚陣・郭嘉法核＋魏騎",
+      "factionFocus": "魏",
+      "formationId": "ying-yang",
+      "difficulty": "中高配",
+      "pveRating": "T0.5",
+      "pvpRating": "T0",
+      "summary": "以郭嘉與張遼為文武雙核，搭配曹操光環、甄氏治療與夏侯惇前排抗壓。改用「鷹揚陣」可在混搭皇甫嵩或 FFT 武將時依然輕鬆啟動陣型。",
+      "tactics": "夏侯惇／曹操頂在前排；郭嘉站 3 號位吃遠程傷害 +8% 轟炸敵群，張遼伺機潛行繞後爆頭敵軍脆皮治療。",
+      "videoIds": [],
+      "slots": [
+        {
+          "generalId": "zhang-liao",
+          "formationSlot": 1,
+          "skillIds": [
+            "yi-shen-shi-dan",
+            "gong-qi-bu-bei"
+          ]
+        },
+        {
+          "generalId": "xiahou-dun",
+          "formationSlot": 2,
+          "skillIds": [
+            "yi-fu-dang-guan",
+            "gu-ruo-jin-tang"
+          ]
+        },
+        {
+          "generalId": "guo-jia",
+          "formationSlot": 3,
+          "skillIds": [
+            "xing-ji-jun-lue",
+            "hu-che"
+          ]
+        },
+        {
+          "generalId": "zhen-shi",
+          "formationSlot": 4,
+          "skillIds": [
+            "combat-016",
+            "zhi-ji"
+          ]
+        },
+        {
+          "generalId": "cao-cao",
+          "formationSlot": 5,
+          "skillIds": [
+            "meng-de-bing-fa",
+            "chen-sha-jue-shui"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "starter-f2p-yingyang",
+      "name": "新手開荒低損鷹揚混搭隊",
+      "archetype": "鷹揚陣・雙坦雙奶穩推",
+      "factionFocus": "混搭",
+      "formationId": "ying-yang",
+      "difficulty": "新手開荒",
+      "pveRating": "T0",
+      "pvpRating": "T2",
+      "summary": "專為開服前期拓荒打高級地設計！孫堅＋皇甫嵩反擊雙坦扛傷，大喬＋步練師雙奶維持滿兵低戰損，搭配開局必練的趙雲逐一點殺野地守軍。",
+      "tactics": "皇甫嵩與孫堅輪流承傷反擊；大喬與步練師穩穩把血線拉滿，趙雲踩 5 號位享傷害 +7% 穩定收割殘血。",
+      "videoIds": [
+        "aDH2Z4LbmXA",
+        "8hlqyTy8eHc"
+      ],
+      "slots": [
+        {
+          "generalId": "huangfu-song",
+          "formationSlot": 1,
+          "skillIds": [
+            "chen-xu-er-ru",
+            "zhi-ji"
+          ]
+        },
+        {
+          "generalId": "sun-jian",
+          "formationSlot": 2,
+          "skillIds": [
+            "yi-fu-dang-guan",
+            "gu-ruo-jin-tang"
+          ]
+        },
+        {
+          "generalId": "bu-lian-shi",
+          "formationSlot": 3,
+          "skillIds": [
+            "combat-016",
+            "zhi-ji"
+          ]
+        },
+        {
+          "generalId": "da-qiao",
+          "formationSlot": 4,
+          "skillIds": [
+            "combat-016",
+            "zhi-ji"
+          ]
+        },
+        {
+          "generalId": "zhao-yun",
+          "formationSlot": 5,
+          "skillIds": [
+            "gong-qi-bu-bei",
+            "yi-shen-shi-dan"
+          ]
+        }
+      ]
+    }
+  ]
+}

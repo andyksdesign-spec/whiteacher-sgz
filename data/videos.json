@@ -1,0 +1,45 @@
+{
+  "channel": {
+    "name": "小白老師",
+    "watermark": "@WHITEACHER",
+    "youtubeHandle": "@little.whiteacher",
+    "youtubeUrl": "https://www.youtube.com/@little.whiteacher",
+    "slogan": "遊戲，我們的第二人生",
+    "officialGameUrl": "https://sangokushi-senkiban.sialiagamesinc.com.tw/"
+  },
+  "videos": [
+    {
+      "id": "BEG14WYrzA8",
+      "title": "【三國志戰棋版】目標吳國火燒隊！赤壁烽火130抽雙陸遜雙周瑜，這歐氣太誇張",
+      "type": "抽卡實戰",
+      "duration": "10:45",
+      "date": "2026-12",
+      "summary": "挑戰赤壁烽火卡池 130 抽，成功湊齊雙陸遜與雙周瑜，吳國火燒連營體系正式成型！影片中也分享火燒隊初期開荒與戰法配置思路。",
+      "relatedGeneralIds": ["lu-xun", "zhou-yu", "sun-quan", "bu-lian-shi"],
+      "relatedTeamIds": ["wu-fire-longxiang"],
+      "tags": ["赤壁烽火", "吳國火燒隊", "130抽"]
+    },
+    {
+      "id": "aDH2Z4LbmXA",
+      "title": "【三國志戰棋版】FFT聯動開局抽卡！孫權周瑜步練師到手，吳隊要成形了嗎？",
+      "type": "開局抽卡",
+      "duration": "06:07",
+      "date": "2026-12",
+      "summary": "《FINAL FANTASY TACTICS》聯動開局新手池實測！一次入手孫權、周瑜、步練師與關羽、趙雲等核心金將，分析開局抽卡方向與吳蜀抉擇。",
+      "relatedGeneralIds": ["sun-quan", "zhou-yu", "bu-lian-shi", "guan-yu", "zhao-yun", "xiahou-dun", "huang-yueying", "diao-chan", "orlandeau", "ramza"],
+      "relatedTeamIds": ["wu-fire-longxiang", "fft-wu-thunder", "shu-guanyu-fengshi", "shu-heyi-meta"],
+      "tags": ["FFT聯動", "開局抽卡", "新手建議"]
+    },
+    {
+      "id": "8hlqyTy8eHc",
+      "title": "【三國志戰棋版】課金招募直播！孫權的吳隊還是劉備的蜀隊？抽到誰就玩誰，聽天由命",
+      "type": "直播 VOD",
+      "duration": "直播回放",
+      "date": "2026-12",
+      "summary": "完整課金招募直播回放！開局帳號面對孫權吳隊與劉備蜀隊的兩條路線交叉口，邊抽邊與聊天室討論 S1 國家隊成型成本與資源分配。",
+      "relatedGeneralIds": ["sun-quan", "liu-bei", "guan-yu", "zhao-yun", "zhou-yu"],
+      "relatedTeamIds": ["wu-fire-longxiang", "shu-guanyu-fengshi", "shu-heyi-meta", "starter-f2p-yingyang"],
+      "tags": ["招募直播", "吳隊vs蜀隊", "資源規劃"]
+    }
+  ]
+}

@@ -1,0 +1,1225 @@
+{
+  "meta": {
+    "season": "台服 S1（含 FFT 聯動・實機已實裝全角色）",
+    "lastUpdated": "2026-12-17",
+    "note": "已依台服實機錄影核對完畢，僅收錄目前台服已實裝武將（無統御／御值限制）。"
+  },
+  "generals": [
+    {
+      "id": "zhou-yu",
+      "name": "周瑜",
+      "title": "美周郎",
+      "faction": "吳",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "範圍謀略 / 灼燒核心",
+      "pveTier": "T0.5",
+      "pvpTier": "T0",
+      "summary": "吳國火燒隊靈魂輸出！主動謀略技能神火計造成高額範圍傷害並疊加灼燒，搭配陸遜連鎖引爆極為毀滅。",
+      "innateSkillId": "shen-huo-ji",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "chen-sha-jue-shui",
+        "xing-ji-jun-lue",
+        "hu-che"
+      ],
+      "stats": {
+        "war": 71,
+        "int": 97,
+        "cmd": 86,
+        "spd": 85
+      },
+      "portrait": "assets/generals/周瑜.png",
+      "tags": [
+        "火燒隊",
+        "AOE謀略",
+        "S1核心"
+      ]
+    },
+    {
+      "id": "lu-xun",
+      "name": "陸遜",
+      "title": "江東儒將",
+      "faction": "吳",
+      "coopFaction": null,
+      "troop": "槍兵",
+      "rarity": "橙",
+      "role": "連鎖灼燒 / 持續爆發",
+      "pveTier": "T0.5",
+      "pvpTier": "T0",
+      "summary": "赤壁烽火卡池焦點！火燒連營可使灼燒狀態向周圍敵軍連鎖傳遞並引爆，與周瑜堪稱 S1 吳國雙壁。",
+      "innateSkillId": "huo-shao-lian-ying",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "chen-sha-jue-shui",
+        "xing-ji-jun-lue",
+        "hu-che"
+      ],
+      "stats": {
+        "war": 69,
+        "int": 96,
+        "cmd": 87,
+        "spd": 83
+      },
+      "portrait": "assets/generals/陸遜.png",
+      "tags": [
+        "火燒隊",
+        "連鎖傷害",
+        "T0輸出"
+      ]
+    },
+    {
+      "id": "sun-quan",
+      "name": "孫權",
+      "title": "吳大帝",
+      "faction": "吳",
+      "coopFaction": null,
+      "troop": "槍兵",
+      "rarity": "橙",
+      "role": "核心輔助 / 增益傳遞",
+      "pveTier": "T1",
+      "pvpTier": "T0.5",
+      "summary": "吳隊核心發動機！能透過戰法疊加與傳遞強力屬性增益給周瑜、陸遜或奧蘭多，極大提高隊伍上限。",
+      "innateSkillId": "zi-ran-ying-lue",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 78,
+        "int": 88,
+        "cmd": 87,
+        "spd": 84
+      },
+      "portrait": "assets/generals/孫權.png",
+      "tags": [
+        "吳隊核心",
+        "增益傳遞",
+        "開局熱門"
+      ]
+    },
+    {
+      "id": "cheng-pu",
+      "name": "程普",
+      "title": "江東宿將",
+      "faction": "吳",
+      "coopFaction": null,
+      "troop": "盾兵",
+      "rarity": "橙",
+      "role": "護盾抵禦 / 吳國鐵盾",
+      "pveTier": "T0.5",
+      "pvpTier": "T0",
+      "summary": "吳國前排盾坦支柱！興王定霸提供護盾並獲得抵禦，保護後排周瑜、大喬與步練師穩定輸出。",
+      "innateSkillId": "xing-wang-ding-ba",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "gu-ruo-jin-tang",
+        "yi-fu-dang-guan",
+        "combat-014"
+      ],
+      "stats": {
+        "war": 79,
+        "int": 76,
+        "cmd": 93,
+        "spd": 68
+      },
+      "portrait": "assets/generals/程普.png",
+      "tags": [
+        "吳國主坦",
+        "護盾抵禦",
+        "前排"
+      ]
+    },
+    {
+      "id": "sun-jian",
+      "name": "孫堅",
+      "title": "江東猛虎",
+      "faction": "吳",
+      "coopFaction": null,
+      "troop": "盾兵",
+      "rarity": "橙",
+      "role": "嘲諷前排 / 開荒戰神",
+      "pveTier": "T0.5",
+      "pvpTier": "T1",
+      "summary": "開服平民戰神！江東猛虎群體嘲諷配合高減傷與反擊，前期搭配大喬即可低戰損穩刷高級地。",
+      "innateSkillId": "meng-hu-xiao-shan",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "gu-ruo-jin-tang",
+        "yi-fu-dang-guan",
+        "combat-014"
+      ],
+      "stats": {
+        "war": 90,
+        "int": 75,
+        "cmd": 92,
+        "spd": 72
+      },
+      "portrait": "assets/generals/孫堅.png",
+      "tags": [
+        "開荒神將",
+        "群體嘲諷",
+        "平民首選"
+      ]
+    },
+    {
+      "id": "da-qiao",
+      "name": "大喬",
+      "title": "國色流離",
+      "faction": "吳",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "團隊治療 / 開荒神輔",
+      "pveTier": "T0",
+      "pvpTier": "T1",
+      "summary": "前期極容易成型的強力治療與減傷輔助，搭配孫堅與周瑜火燒隊能大幅壓低戰損，開荒打架兩相宜。",
+      "innateSkillId": "hun-qian-meng-ying",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "combat-016",
+        "combat-009",
+        "combat-061"
+      ],
+      "stats": {
+        "war": 34,
+        "int": 88,
+        "cmd": 69,
+        "spd": 79
+      },
+      "portrait": "assets/generals/大喬.png",
+      "tags": [
+        "開荒神輔",
+        "吳隊奶媽",
+        "龍驤陣"
+      ]
+    },
+    {
+      "id": "bu-lian-shi",
+      "name": "步練師",
+      "title": "吳國淑媛",
+      "faction": "吳",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "群體治療 / 免傷輔助",
+      "pveTier": "T1",
+      "pvpTier": "T1",
+      "summary": "寵冠後庭為大範圍友軍恢復兵力並獲得免傷，吳隊與混搭陣容最親民穩定的雙奶拼圖之一。",
+      "innateSkillId": "chong-guan-hou-ting",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "combat-016",
+        "combat-009",
+        "combat-061"
+      ],
+      "stats": {
+        "war": 32,
+        "int": 89,
+        "cmd": 74,
+        "spd": 77
+      },
+      "portrait": "assets/generals/步練師.png",
+      "tags": [
+        "吳國奶媽",
+        "群體治療",
+        "開局好用"
+      ]
+    },
+    {
+      "id": "huang-gai",
+      "name": "黃蓋",
+      "title": "苦肉老將",
+      "faction": "吳",
+      "coopFaction": null,
+      "troop": "盾兵",
+      "rarity": "橙",
+      "role": "灼燒反傷 / 火燒前排",
+      "pveTier": "T1",
+      "pvpTier": "T1",
+      "summary": "苦肉計造成兵刃傷害且受擊時反手施加灼燒，在缺少陸遜或孫堅時是吳國火燒龍驤陣的優秀前排替補。",
+      "innateSkillId": "ku-rou-ji",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "chen-sha-jue-shui",
+        "xing-ji-jun-lue",
+        "hu-che"
+      ],
+      "stats": {
+        "war": 85,
+        "int": 73,
+        "cmd": 83,
+        "spd": 74
+      },
+      "portrait": "assets/generals/黃蓋.png",
+      "tags": [
+        "火燒替補",
+        "灼燒反擊",
+        "吳盾"
+      ]
+    },
+    {
+      "id": "liu-bei",
+      "name": "劉備",
+      "title": "漢昭烈帝",
+      "faction": "蜀",
+      "coopFaction": null,
+      "troop": "盾兵",
+      "rarity": "橙",
+      "role": "分擔傷害 / 蜀國奶盾",
+      "pveTier": "T0",
+      "pvpTier": "T0",
+      "summary": "蜀國無可取代的絕對核心！桃園結義可為核心隊友分擔傷害並持續治療，極大幅度拉高隊伍容錯率。",
+      "innateSkillId": "tao-yuan-jie-yi",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "combat-016",
+        "combat-009",
+        "combat-061"
+      ],
+      "stats": {
+        "war": 76,
+        "int": 87,
+        "cmd": 90,
+        "spd": 75
+      },
+      "portrait": "assets/generals/劉備.png",
+      "tags": [
+        "蜀國核心",
+        "桃園結義",
+        "T0神輔"
+      ]
+    },
+    {
+      "id": "guan-yu",
+      "name": "關羽",
+      "title": "武聖",
+      "faction": "蜀",
+      "coopFaction": null,
+      "troop": "騎兵",
+      "rarity": "橙",
+      "role": "大範圍兵刃 / 減速壓制",
+      "pveTier": "T0.5",
+      "pvpTier": "T0",
+      "summary": "高機動騎兵大核！水淹七軍擁有巨型範圍傷害並壓制敵方移動與輸出，鋒矢陣 1 號位衝鋒威力十足。",
+      "innateSkillId": "shui-yan-qi-jun",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 98,
+        "int": 77,
+        "cmd": 91,
+        "spd": 88
+      },
+      "portrait": "assets/generals/關羽.png",
+      "tags": [
+        "五虎上將",
+        "騎兵大核",
+        "範圍AOE"
+      ]
+    },
+    {
+      "id": "zhao-yun",
+      "name": "趙雲",
+      "title": "常山趙子龍",
+      "faction": "蜀",
+      "coopFaction": null,
+      "troop": "槍兵",
+      "rarity": "橙",
+      "role": "七進七出 / 收割戰神",
+      "pveTier": "T0",
+      "pvpTier": "T0",
+      "summary": "全遊戲最絲滑的物理突進戰神！免控追擊「七進七出」，開荒單騎無雙、PVP 直切敵軍後排，傳承戰法一身是膽亦為神技。",
+      "innateSkillId": "qi-jin-qi-chu",
+      "inheritSkillId": "yi-shen-shi-dan",
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 96,
+        "int": 79,
+        "cmd": 90,
+        "spd": 93
+      },
+      "portrait": "assets/generals/趙雲.png",
+      "tags": [
+        "開荒T0",
+        "切後排",
+        "免控追擊"
+      ]
+    },
+    {
+      "id": "zhuge-liang",
+      "name": "諸葛亮",
+      "title": "臥龍",
+      "faction": "蜀",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "神機妙算控場 / 頂級謀略",
+      "pveTier": "T0.5",
+      "pvpTier": "T0",
+      "summary": "全遊戲最高智力成長！神機妙算兼具大範圍謀略傷害、控場與反制敵方主動戰法，蜀國鶴翼與法系混編核心。",
+      "innateSkillId": "shen-ji-miao-suan",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "chen-sha-jue-shui",
+        "xing-ji-jun-lue",
+        "hu-che"
+      ],
+      "stats": {
+        "war": 42,
+        "int": 100,
+        "cmd": 91,
+        "spd": 80
+      },
+      "portrait": "assets/generals/諸葛亮.png",
+      "tags": [
+        "全遊戲最高智",
+        "T0控場",
+        "鶴翼核心"
+      ]
+    },
+    {
+      "id": "zhang-fei",
+      "name": "張飛",
+      "title": "萬人敵",
+      "faction": "蜀",
+      "coopFaction": null,
+      "troop": "盾兵",
+      "rarity": "橙",
+      "role": "前排盾坦 / 挑釁破防",
+      "pveTier": "T1",
+      "pvpTier": "T0.5",
+      "summary": "桃園三結義前排戰坦！燕人咆哮造成範圍兵刃傷害並挑釁敵軍，配合劉備分傷站前排穩吃火力。",
+      "innateSkillId": "yan-ren-pao-xiao",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "gu-ruo-jin-tang",
+        "yi-fu-dang-guan",
+        "combat-014"
+      ],
+      "stats": {
+        "war": 97,
+        "int": 45,
+        "cmd": 89,
+        "spd": 79
+      },
+      "portrait": "assets/generals/張飛.png",
+      "tags": [
+        "桃園隊",
+        "挑釁前排",
+        "五虎"
+      ]
+    },
+    {
+      "id": "huang-yueying",
+      "name": "黃月英",
+      "title": "蜀漢奇女",
+      "faction": "蜀",
+      "coopFaction": null,
+      "troop": "槍兵",
+      "rarity": "橙",
+      "role": "遠程機關 / 蜀隊輔助",
+      "pveTier": "T0.5",
+      "pvpTier": "T0.5",
+      "summary": "蜀國戰術級輔助！能架設裝置與提供團隊戰術增益，與關羽、趙雲、拉姆薩組成鋒矢／鶴翼蜀隊相當實用。",
+      "innateSkillId": "gong-shen-tian-gong",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 35,
+        "int": 89,
+        "cmd": 71,
+        "spd": 76
+      },
+      "portrait": "assets/generals/黃月英.png",
+      "tags": [
+        "戰術輔助",
+        "召喚裝置",
+        "蜀隊拼圖"
+      ]
+    },
+    {
+      "id": "gan-shi",
+      "name": "甘氏",
+      "title": "昭烈皇后",
+      "faction": "蜀",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "範圍持續治療 / 蜀國奶媽",
+      "pveTier": "T0.5",
+      "pvpTier": "T1",
+      "summary": "淑慎其身提供範圍持續兵力恢復！在未入手劉備前，是關羽＋趙雲蜀國隊最穩定可靠的專屬治療核心。",
+      "innateSkillId": "shu-shen-qi-shen",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "combat-016",
+        "combat-009",
+        "combat-061"
+      ],
+      "stats": {
+        "war": 34,
+        "int": 86,
+        "cmd": 79,
+        "spd": 74
+      },
+      "portrait": "assets/generals/甘氏.png",
+      "tags": [
+        "蜀國奶媽",
+        "持續恢復",
+        "鋒矢陣"
+      ]
+    },
+    {
+      "id": "liao-hua",
+      "name": "廖化",
+      "title": "蜀漢老將",
+      "faction": "蜀",
+      "coopFaction": null,
+      "troop": "盾兵",
+      "rarity": "紫",
+      "role": "平民先鋒 / 開荒替補",
+      "pveTier": "T2",
+      "pvpTier": "T2",
+      "summary": "前期過渡極好取得滿紅的紫將盾兵，擁有自補與先鋒扛傷能力，開荒初期缺金將時非常實用的工具人。",
+      "innateSkillId": "lao-dang-yi-zhuang",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 81,
+        "int": 58,
+        "cmd": 80,
+        "spd": 71
+      },
+      "portrait": "assets/generals/廖化.png",
+      "tags": [
+        "紫將滿紅",
+        "前期過渡",
+        "蜀盾"
+      ]
+    },
+    {
+      "id": "cao-cao",
+      "name": "曹操",
+      "title": "魏武帝",
+      "faction": "魏",
+      "coopFaction": null,
+      "troop": "騎兵",
+      "rarity": "橙",
+      "role": "魏國核心 / 標記吸血",
+      "pveTier": "T0.5",
+      "pvpTier": "T0",
+      "summary": "亂世奸雄標記敵軍並引爆吸回兵力，自身坦度與續航極高，拆解戰法「孟德兵法」更是頂配光環神技。",
+      "innateSkillId": "luan-shi-jian-xiong",
+      "inheritSkillId": "meng-de-bing-fa",
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 80,
+        "int": 91,
+        "cmd": 96,
+        "spd": 86
+      },
+      "portrait": "assets/generals/曹操.png",
+      "tags": [
+        "魏國核心",
+        "坦輔一體",
+        "孟德兵法來源"
+      ]
+    },
+    {
+      "id": "guo-jia",
+      "name": "郭嘉",
+      "title": "鬼才",
+      "faction": "魏",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "高頻減CD法核 / 爆發輸出",
+      "pveTier": "T0.5",
+      "pvpTier": "T0",
+      "summary": "魏國第一謀略大核！奇佐鬼才帶來極高的法術連發與冷卻優勢，拆解戰法「沉沙決水」為謀略隊必備神技。",
+      "innateSkillId": "qi-zuo-gui-cai",
+      "inheritSkillId": "chen-sha-jue-shui",
+      "recommendedSkillIds": [
+        "chen-sha-jue-shui",
+        "xing-ji-jun-lue",
+        "hu-che"
+      ],
+      "stats": {
+        "war": 31,
+        "int": 97,
+        "cmd": 78,
+        "spd": 85
+      },
+      "portrait": "assets/generals/郭嘉.png",
+      "tags": [
+        "魏智核心",
+        "沉沙來源",
+        "減CD法師"
+      ]
+    },
+    {
+      "id": "zhang-liao",
+      "name": "張遼",
+      "title": "威震逍遙津",
+      "faction": "魏",
+      "coopFaction": null,
+      "troop": "騎兵",
+      "rarity": "橙",
+      "role": "隱匿刺殺 / 爆頭騎核",
+      "pveTier": "T1",
+      "pvpTier": "T0.5",
+      "summary": "魏國第一物理刺客！具備潛行接近與極致單點爆頭能力，配合魏國方圓陣與曹操光環能迅速蒸發敵軍主將。",
+      "innateSkillId": "wei-zhen-xiao-yao",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 95,
+        "int": 76,
+        "cmd": 86,
+        "spd": 95
+      },
+      "portrait": "assets/generals/張遼.png",
+      "tags": [
+        "隱匿刺殺",
+        "極速騎兵",
+        "後排殺手"
+      ]
+    },
+    {
+      "id": "xiahou-dun",
+      "name": "夏侯惇",
+      "title": "剛烈獨眼",
+      "faction": "魏",
+      "coopFaction": null,
+      "troop": "盾兵",
+      "rarity": "橙",
+      "role": "反擊鐵盾 / 越打越痛",
+      "pveTier": "T0.5",
+      "pvpTier": "T0.5",
+      "summary": "魏國最穩固的盾兵前排！受到傷害觸發剛烈反擊並降低敵方輸出，放在方圓陣 5 號位（兵刃免傷+16%）極難被擊穿。",
+      "innateSkillId": "gang-lie-bu-qu",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "gu-ruo-jin-tang",
+        "yi-fu-dang-guan",
+        "combat-014"
+      ],
+      "stats": {
+        "war": 92,
+        "int": 68,
+        "cmd": 89,
+        "spd": 84
+      },
+      "portrait": "assets/generals/夏侯惇.png",
+      "tags": [
+        "反擊流",
+        "方圓陣主坦",
+        "魏盾"
+      ]
+    },
+    {
+      "id": "xiahou-yuan",
+      "name": "夏侯淵",
+      "title": "虎步關右",
+      "faction": "魏",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "遠程兵刃 / 潰逃壓制",
+      "pveTier": "T1",
+      "pvpTier": "T0.5",
+      "summary": "虎步關右造成高額遠程兵刃傷害並施加【潰逃】持續扣血，實戰中常與曹操、夏侯惇、甄氏組成魏國方圓國家隊。",
+      "innateSkillId": "hu-bu-guan-you",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 91,
+        "int": 63,
+        "cmd": 88,
+        "spd": 86
+      },
+      "portrait": "assets/generals/夏侯淵.png",
+      "tags": [
+        "魏弓核心",
+        "潰逃流",
+        "方圓陣"
+      ]
+    },
+    {
+      "id": "zhen-shi",
+      "name": "甄氏",
+      "title": "洛水神女",
+      "faction": "魏",
+      "coopFaction": null,
+      "troop": "盾兵",
+      "rarity": "橙",
+      "role": "傳遞治療 / 魏國核心奶盾",
+      "pveTier": "T0.5",
+      "pvpTier": "T0.5",
+      "summary": "魏國不可或缺的專職治療核心！洛神能造成可傳遞的兵力恢復與治癒效果，放方圓陣 4 號位治療效果再 +9%。",
+      "innateSkillId": "luo-shen",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "combat-016",
+        "combat-009",
+        "combat-061"
+      ],
+      "stats": {
+        "war": 44,
+        "int": 91,
+        "cmd": 80,
+        "spd": 79
+      },
+      "portrait": "assets/generals/甄氏.png",
+      "tags": [
+        "魏國奶媽",
+        "傳遞治療",
+        "方圓陣"
+      ]
+    },
+    {
+      "id": "le-jin",
+      "name": "樂進",
+      "title": "先登猛將",
+      "faction": "魏",
+      "coopFaction": null,
+      "troop": "騎兵",
+      "rarity": "橙",
+      "role": "先登突擊 / 破甲前鋒",
+      "pveTier": "T1",
+      "pvpTier": "T1",
+      "summary": "驍勇先登突擊造成兵刃傷害並破甲，在魏國騎兵與鷹揚／鋒矢混編隊中是相當實用的物理破防手。",
+      "innateSkillId": "xiao-yong-xian-deng",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 85,
+        "int": 61,
+        "cmd": 81,
+        "spd": 84
+      },
+      "portrait": "assets/generals/樂進.png",
+      "tags": [
+        "破甲突擊",
+        "魏騎",
+        "先登"
+      ]
+    },
+    {
+      "id": "xi-zhi-cai",
+      "name": "戲志才",
+      "title": "早逝奇才",
+      "faction": "魏",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "減傷輔助 / 謀略策應",
+      "pveTier": "T1",
+      "pvpTier": "T1",
+      "summary": "玄機挫銳造成謀略傷害並降低敵軍傷害，缺少郭嘉或張遼時可頂替進入魏國國家隊。",
+      "innateSkillId": "xuan-ji-cuo-rui",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "chen-sha-jue-shui",
+        "xing-ji-jun-lue",
+        "hu-che"
+      ],
+      "stats": {
+        "war": 40,
+        "int": 90,
+        "cmd": 70,
+        "spd": 76
+      },
+      "portrait": "assets/generals/戲志才.png",
+      "tags": [
+        "降低敵傷",
+        "魏國補位",
+        "謀略"
+      ]
+    },
+    {
+      "id": "lu-bu",
+      "name": "呂布",
+      "title": "飛將無雙",
+      "faction": "群",
+      "coopFaction": null,
+      "troop": "騎兵",
+      "rarity": "橙",
+      "role": "極限物理核 / 再動斬殺",
+      "pveTier": "T1",
+      "pvpTier": "T0.5",
+      "summary": "全遊戲最高武力面板！擊殺後可觸發「天下無雙」再動連斬，搭配群雄魚鱗陣前 3 回合增傷打出極限秒殺。",
+      "innateSkillId": "tian-xia-wu-shuang",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 100,
+        "int": 35,
+        "cmd": 85,
+        "spd": 94
+      },
+      "portrait": "assets/generals/呂布.png",
+      "tags": [
+        "全遊戲最高武力",
+        "再動收割",
+        "魚鱗核心"
+      ]
+    },
+    {
+      "id": "yuan-shao",
+      "name": "袁紹",
+      "title": "四世三公",
+      "faction": "群",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "召喚箭塔 / 群雄領袖",
+      "pveTier": "T0.5",
+      "pvpTier": "T0.5",
+      "summary": "群雄陣地戰核心！高櫓連營消耗兵力召喚箭塔持續轟炸與卡位，放在魚鱗陣與華雄、呂布配合極具壓迫力。",
+      "innateSkillId": "gao-lu-lian-ying",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "chen-sha-jue-shui",
+        "xing-ji-jun-lue",
+        "hu-che"
+      ],
+      "stats": {
+        "war": 84,
+        "int": 87,
+        "cmd": 89,
+        "spd": 81
+      },
+      "portrait": "assets/generals/袁紹.png",
+      "tags": [
+        "召喚箭塔",
+        "群雄核心",
+        "陣地戰"
+      ]
+    },
+    {
+      "id": "hua-xiong",
+      "name": "華雄",
+      "title": "汜水關猛將",
+      "faction": "群",
+      "coopFaction": null,
+      "troop": "騎兵",
+      "rarity": "橙",
+      "role": "多段兵刃 / 群雄突擊",
+      "pveTier": "T1",
+      "pvpTier": "T0.5",
+      "summary": "桀驁自恃能打出多次高頻兵刃傷害，武力與統率成長皆高達 3.8+，群雄魚鱗陣重要的前排物理輸出。",
+      "innateSkillId": "jie-ao-zi-shi",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 94,
+        "int": 68,
+        "cmd": 88,
+        "spd": 85
+      },
+      "portrait": "assets/generals/華雄.png",
+      "tags": [
+        "多段兵刃",
+        "群雄騎兵",
+        "魚鱗陣"
+      ]
+    },
+    {
+      "id": "diao-chan",
+      "name": "貂蟬",
+      "title": "閉月傾城",
+      "faction": "群",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "強控混亂 / 魅惑核心",
+      "pveTier": "T1",
+      "pvpTier": "T0.5",
+      "summary": "美人計強迫敵方陷入混亂或分擔傷害，讓對方高輸出核心自相殘殺，在 PVP 往往能一發逆轉戰局。",
+      "innateSkillId": "mei-ren-ji",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 40,
+        "int": 88,
+        "cmd": 73,
+        "spd": 88
+      },
+      "portrait": "assets/generals/貂蟬.png",
+      "tags": [
+        "混亂強控",
+        "群雄",
+        "PVP奇兵"
+      ]
+    },
+    {
+      "id": "chen-gong",
+      "name": "陳宮",
+      "title": "智謀軍師",
+      "faction": "群",
+      "coopFaction": null,
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "中毒持續傷 / 群雄謀師",
+      "pveTier": "T1",
+      "pvpTier": "T1",
+      "summary": "鵲巢鳩佔造成謀略傷害並施加【中毒】，在群雄魚鱗陣 3 號位吃滿前 3 回合 +15% 謀略加成表現出色。",
+      "innateSkillId": "que-chao-jiu-zhan",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "chen-sha-jue-shui",
+        "xing-ji-jun-lue",
+        "hu-che"
+      ],
+      "stats": {
+        "war": 62,
+        "int": 91,
+        "cmd": 81,
+        "spd": 80
+      },
+      "portrait": "assets/generals/陳宮.png",
+      "tags": [
+        "中毒流",
+        "群雄謀略",
+        "魚鱗陣"
+      ]
+    },
+    {
+      "id": "gao-shun",
+      "name": "高順",
+      "title": "陷陣營統帥",
+      "faction": "群",
+      "coopFaction": null,
+      "troop": "盾兵",
+      "rarity": "橙",
+      "role": "受擊回血 / 群雄盾坦",
+      "pveTier": "T1",
+      "pvpTier": "T1",
+      "summary": "整裝待陣受到傷害後自動恢復兵力，目前群雄唯一實裝的優質橙色盾坦，負責替呂布、袁紹、貂蟬頂前排。",
+      "innateSkillId": "zheng-zhuang-dai-zhen",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "gu-ruo-jin-tang",
+        "yi-fu-dang-guan",
+        "combat-014"
+      ],
+      "stats": {
+        "war": 86,
+        "int": 66,
+        "cmd": 87,
+        "spd": 72
+      },
+      "portrait": "assets/generals/高順.png",
+      "tags": [
+        "受擊回血",
+        "群雄主坦",
+        "陷陣營"
+      ]
+    },
+    {
+      "id": "huangfu-song",
+      "name": "皇甫嵩",
+      "title": "漢末名將",
+      "faction": "群",
+      "coopFaction": null,
+      "troop": "槍兵",
+      "rarity": "橙",
+      "role": "反擊前鋒 / 開荒戰神",
+      "pveTier": "T0.5",
+      "pvpTier": "T1",
+      "summary": "國之柱石每回合額外反擊一次！極度適合開荒越級打地抗傷，反擊流搭配鷹揚／魚鱗陣性價比極高。",
+      "innateSkillId": "guo-zhi-zhu-shi",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "gu-ruo-jin-tang",
+        "yi-fu-dang-guan",
+        "combat-014"
+      ],
+      "stats": {
+        "war": 82,
+        "int": 75,
+        "cmd": 88,
+        "spd": 76
+      },
+      "portrait": "assets/generals/皇甫嵩.png",
+      "tags": [
+        "額外反擊",
+        "開荒神將",
+        "群槍"
+      ]
+    },
+    {
+      "id": "lu-zhi",
+      "name": "盧植",
+      "title": "尚書名儒",
+      "faction": "群",
+      "coopFaction": null,
+      "troop": "槍兵",
+      "rarity": "橙",
+      "role": "單體易傷 / 群雄謀將",
+      "pveTier": "T1",
+      "pvpTier": "T1",
+      "summary": "決勝廟堂造成單體謀略傷害並使目標獲得【易傷】，協助隊伍集火點殺敵軍核心前排。",
+      "innateSkillId": "jue-sheng-miao-tang",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 64,
+        "int": 85,
+        "cmd": 78,
+        "spd": 78
+      },
+      "portrait": "assets/generals/盧植.png",
+      "tags": [
+        "單體易傷",
+        "群雄謀略",
+        "點殺輔助"
+      ]
+    },
+    {
+      "id": "orlandeau",
+      "name": "奧蘭多",
+      "title": "雷神古雷格 (FFT聯動)",
+      "faction": "異",
+      "coopFaction": "吳",
+      "troop": "槍兵",
+      "rarity": "橙",
+      "role": "九宮格劍技連發 / T0爆破",
+      "pveTier": "T0",
+      "pvpTier": "T0",
+      "summary": "《FFT》聯動天花板「雷神」！暗黑之劍九宮格高傷帶詛咒＋吸血護盾，配全劍技有機會連環清場，掛靠吳國直接享龍驤陣與吳國加成。",
+      "innateSkillId": "an-hei-zhi-jian",
+      "inheritSkillId": "quan-jian-ji",
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 99,
+        "int": 79,
+        "cmd": 90,
+        "spd": 91
+      },
+      "portrait": "assets/generals/奧蘭多.png",
+      "tags": [
+        "FFT聯動",
+        "異・吳",
+        "T0雷神"
+      ]
+    },
+    {
+      "id": "ramza",
+      "name": "拉姆薩",
+      "title": "獅子戰爭主角 (FFT聯動)",
+      "faction": "異",
+      "coopFaction": "蜀",
+      "troop": "盾兵",
+      "rarity": "橙",
+      "role": "簽到免費送 / 謀略坦輔",
+      "pveTier": "T0.5",
+      "pvpTier": "T1",
+      "summary": "聯動簽到免費入手的優質盾兵！最終究極提供範圍謀略爆發，掛靠蜀國無痛融入關羽趙雲隊。",
+      "innateSkillId": "zui-zhong-jiu-ji",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "gu-ruo-jin-tang",
+        "yi-fu-dang-guan",
+        "combat-014"
+      ],
+      "stats": {
+        "war": 83,
+        "int": 91,
+        "cmd": 88,
+        "spd": 85
+      },
+      "portrait": "assets/generals/拉姆薩.png",
+      "tags": [
+        "FFT聯動",
+        "異・蜀",
+        "免費金將"
+      ]
+    },
+    {
+      "id": "agrias",
+      "name": "阿格莉亞絲",
+      "title": "聖騎士 (FFT聯動)",
+      "faction": "異",
+      "coopFaction": "群",
+      "troop": "盾兵",
+      "rarity": "橙",
+      "role": "十字混傷 / 強控混亂",
+      "pveTier": "T1",
+      "pvpTier": "T0.5",
+      "summary": "聖光爆裂破對十字直線造成兵刃＋謀略混合傷害並高機率觸發【混亂】，掛靠群雄與貂蟬組成雙混亂控場極強。",
+      "innateSkillId": "sheng-guang-bao-lie-po",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 89,
+        "int": 85,
+        "cmd": 87,
+        "spd": 82
+      },
+      "portrait": "assets/generals/阿格莉亞絲.png",
+      "tags": [
+        "FFT聯動",
+        "異・群",
+        "十字混亂"
+      ]
+    },
+    {
+      "id": "delita",
+      "name": "迪利塔",
+      "title": "時代英雄王 (FFT聯動)",
+      "faction": "異",
+      "coopFaction": "魏",
+      "troop": "槍兵",
+      "rarity": "橙",
+      "role": "閃電突刺 / 魏國聯動輸出",
+      "pveTier": "T1",
+      "pvpTier": "T0.5",
+      "summary": "《FFT》聯動槍兵強角！掛靠魏國可直接吃滿方圓陣加成，無雙閃電突刺打出高爆發並擾亂敵方陣腳。",
+      "innateSkillId": "wu-shuang-shan-dian",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 93,
+        "int": 77,
+        "cmd": 85,
+        "spd": 90
+      },
+      "portrait": "assets/generals/迪利塔.png",
+      "tags": [
+        "FFT聯動",
+        "異・魏",
+        "方圓陣"
+      ]
+    },
+    {
+      "id": "orran",
+      "name": "歐蘭",
+      "title": "占星術士 (FFT聯動)",
+      "faction": "異",
+      "coopFaction": "群",
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "範圍沉睡 / 強控法師",
+      "pveTier": "T1",
+      "pvpTier": "T0.5",
+      "summary": "《FFT》聯動強力控場法師！星天停止對範圍敵軍造成謀略傷害並施加【沉睡】，搭配群雄魚鱗陣控場壓制力驚人。",
+      "innateSkillId": "xing-tian-ting-zhi",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "chen-sha-jue-shui",
+        "xing-ji-jun-lue",
+        "hu-che"
+      ],
+      "stats": {
+        "war": 55,
+        "int": 94,
+        "cmd": 82,
+        "spd": 86
+      },
+      "portrait": "assets/generals/歐蘭.png",
+      "tags": [
+        "FFT聯動",
+        "異・群",
+        "範圍沉睡"
+      ]
+    },
+    {
+      "id": "mustadio",
+      "name": "姆斯塔迪奧",
+      "title": "機工士 (FFT聯動)",
+      "faction": "異",
+      "coopFaction": "蜀",
+      "troop": "弓兵",
+      "rarity": "橙",
+      "role": "遠程雙控 / 繳械計窮",
+      "pveTier": "T1",
+      "pvpTier": "T1",
+      "summary": "《FFT》聯動遠程射手！擊腕造成傷害並施加【繳械】或【計窮】，能遠距離封鎖敵方普攻核心或主動法師。",
+      "innateSkillId": "ji-wan",
+      "inheritSkillId": null,
+      "recommendedSkillIds": [
+        "yi-shen-shi-dan",
+        "chen-xu-er-ru",
+        "gong-qi-bu-bei"
+      ],
+      "stats": {
+        "war": 76,
+        "int": 84,
+        "cmd": 78,
+        "spd": 86
+      },
+      "portrait": "assets/generals/姆斯塔迪奧.png",
+      "tags": [
+        "FFT聯動",
+        "異・蜀",
+        "繳械計窮"
+      ]
+    }
+  ]
+}
